@@ -1,0 +1,22 @@
+1. Book ID: 001
+ - Title: The Constitution of Kenya, 2010
+ - Author: Government of Kenya
+ - Category: Constitutional Law
+ - Publication Year: 2010
+ - Status: Available
+
+2.Book ID: 004
+ - Title: Salmond on Jurisprudence
+ - Author: P.J. Fitzgerald
+ - Category: Jurisprudence
+ - Publication Year: 1966
+ - ISBN: 9788175340017
+ - Status: Available
+
+3.Book ID: LAW003
+ - Title: The Law of Contract
+ - Author: G.H. Treitel
+ - Category: Contract Law
+ - Publication Year: 2020
+ - ISBN: 9780414072414
+ - Status: Available
